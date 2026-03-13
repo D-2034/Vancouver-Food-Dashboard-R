@@ -2,6 +2,10 @@
 
 An interactive Shiny dashboard for exploring food programs across Vancouver neighbourhoods. Users can filter by meal cost, local area, and program features, then click any map location to view program details and contact information.
 
+## Post Cloud Deployment Link
+
+https://019ce58d-6a61-c081-3931-f165c2089279.share.connect.posit.cloud/
+
 ---
 
 ## Package Installation
