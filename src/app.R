@@ -1,3 +1,10 @@
+# Auto-install any missing packages
+packages <- c("shiny", "plotly", "dplyr", "readr", 
+              "stringr", "janitor", "here", "bslib", "DT")
+
+missing <- packages[!packages %in% installed.packages()[, "Package"]]
+if (length(missing) > 0) install.packages(missing)
+
 library(shiny)
 library(plotly)     
 library(dplyr)        
